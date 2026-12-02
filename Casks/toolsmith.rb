@@ -1,6 +1,6 @@
 cask "toolsmith" do
-  version "2026.11.6"
-  sha256 "f94ad9ea95b00aeffbf28c81182ffae94ce90c2066341c0ec8fa2cd56df4267e"
+  version "2026.12.0"
+  sha256 "38e38a1614aac439786478d8759ca89f27bb337145754cee185d71b27c0bc5d7"
 
   url "https://github.com/kimjisub/toolsmith/releases/download/v#{version}/Toolsmith-#{version}.dmg"
   name "Toolsmith"
